@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/* Poppins Bold */
+@font-face {
+    font-family: "Poppins";
+    src: url("./assets/fonts/Poppins-Bold.ttf");
+    font-weight: 700;
+}
+
+/* Inter Regular */
+@font-face {
+    font-family: "Inter";
+    src: url("./assets/fonts/Inter_18pt-Regular.ttf");
+    font-weight: 400;
+}
+
+/* Prevent horizontal scroll */
+html,
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: #fffed9;
+}
+
+/* Make sure root also safe */
+#root {
+    overflow-x: hidden;
+}
+
+/* Prevent accidental drag scroll */
+* {
+    box-sizing: border-box;
+}
+
+*::-webkit-scrollbar {
+    display: none;
+}
+
+/* reponsive designs for different screen example */
+/* Prefix	Device
+default	📱 Mobile
+sm	📱📏 Big mobile
+md	📲 Tablet
+lg	💻 Laptop
+xl	🖥️ Desktop
+2xl	🖥️✨ Big screen */
